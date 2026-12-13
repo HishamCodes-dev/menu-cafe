@@ -1,4 +1,11 @@
 menu-cafe
+
+[Live site](https://menu-cafe-ashy.vercel.app)
+
+<img width="900" height="638" alt="Blue Cafe menu on desktop" src="https://github.com/user-attachments/assets/b0b59e4b-3f5d-4a3c-ae07-9d8bce431a11" />
+
+<img width="280" height="619" alt="Blue Cafe menu on a phone" src="https://github.com/user-attachments/assets/b4816751-d4db-41a9-9a68-cc985f9e3363" />
+
 This project is a web-based interactive digital menu designed to provide a seamless user experience for cafe customers. The application leverages dynamic content loading to display menu items efficiently.
 
 Live Demo
