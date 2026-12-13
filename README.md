@@ -2,7 +2,7 @@ MENU_CAFE
 This project is a web-based interactive digital menu designed to provide a seamless user experience for cafe customers. The application leverages dynamic content loading to display menu items efficiently.
 
 Live Demo
-You can view the live project here: https://hishamcodes-dev.github.io/MENU_CAFE/
+You can view the live project here: https://hishamcodes-dev.github.io/menu-cafe/
 
 Technical Specifications
 HTML5: Used for structural markup and semantic web content.
