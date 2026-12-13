@@ -1,4 +1,4 @@
-MENU_CAFE
+menu-cafe
 This project is a web-based interactive digital menu designed to provide a seamless user experience for cafe customers. The application leverages dynamic content loading to display menu items efficiently.
 
 Live Demo
